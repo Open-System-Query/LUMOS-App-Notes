@@ -1,0 +1,17 @@
+{
+  "id": "notes",
+  "name": "Notes",
+  "version": "1.0.0",
+  "category": "Productivity",
+  "brandHex": "#C9961A",
+  "permissions": [
+    "StorageFiles"
+  ],
+  "services": [
+    "ILumosStorageService",
+    "ILumosDisplayService",
+    "ILumosSystemService"
+  ],
+  "sdk": "OpenSystemQuery.LUMOS.Sdk >= 1.0.0",
+  "registrar": "LUMOS.App.Notes.AppModule"
+}
